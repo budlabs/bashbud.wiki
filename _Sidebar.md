@@ -16,8 +16,8 @@
   - [arrays](https://github.com/budRich/bashbud/wiki/04DA_arrays)
   - [printf](https://github.com/budRich/bashbud/wiki/04EA_printf)
   - [cat](https://github.com/budRich/bashbud/wiki/04FA_cat)
+  - [template_order](https://github.com/budRich/bashbud/wiki/04GA_template_order)
 - [extension_scripts](https://github.com/budRich/bashbud/wiki/05AA_extension_scripts)
   - [template_scripts](https://github.com/budRich/bashbud/wiki/05BA_template_scripts)
   - [bump_scripts](https://github.com/budRich/bashbud/wiki/05CA_bump_scripts)
   - [generator_scripts](https://github.com/budRich/bashbud/wiki/05DA_generator_scripts)
-
