@@ -3,7 +3,6 @@
 If the command `bashbud` is executed without any arguments,
 the following error message will get printed:  
 
-
 ```shell
 $ bashbud
 [ERROR] --template '' not found.
